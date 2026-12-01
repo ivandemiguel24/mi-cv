@@ -32,7 +32,7 @@ url : $ {{ steps . deployment . outputs . page_url }}
 steps :
 - name : Descargar el codigo
 uses : actions / checkout@v4
-- name : Configurar GitHub Pages
+- name : Config GitHub Pages
 uses : actions / configure - pages@v4
 - name : Subir los archivos del CV
 uses : actions / upload - pages - artifact@v3
